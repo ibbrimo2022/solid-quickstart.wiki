@@ -1,3 +1,3 @@
 Welcome to the solid-quickstart wiki!
-![AddText_02-02-12 15 03](https://user-images.githubusercontent.com/112275997/219031863-73d7bc71-eb71-46e5-b548-0204631e781e.jpg)
+![Aplikasi-BRImo-Terbaru-Akhirnya-Gunakan-Kode-PIN-Transaksi](https://user-images.githubusercontent.com/112275997/219043282-d2940a5b-cd31-449c-8496-9a2eb4f64c51.jpg)
 
